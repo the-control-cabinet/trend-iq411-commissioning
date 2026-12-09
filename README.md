@@ -11,6 +11,8 @@
 > - **Commissioning:** power, addressing, comms to SET ⟨connection method to confirm for this model⟩, then I/O point-to-point checks.
 > - **Strategy:** duty/standby, interlocks and a PID loop written in Trend strategy modules: sensors, knobs, switches, loops, logic, drivers, time zones.
 > - **Comparison:** the same sequences on ESP32/ESPHome vs Trend: engineering effort, behaviour, diagnostics.
+>
+> **Where it stands (9 Dec 2026):** planned: controller fitted on the rig with its own MCB, commissioning procedure written, strategy drafted; SET access, power-up, point-to-point and functional tests still to do.
 
 **Portfolio position:** Field/automation level · vendor DDC. PLC counterpart: [PLC re-implementation](https://github.com/the-control-cabinet/plc-reimplementation-iec61131). Rig companions: [duty/standby + interlocks](https://github.com/the-control-cabinet/din-rail-rig-duty-standby-interlocks) · [PID rig](https://github.com/the-control-cabinet/pid-anti-hunt-control-rig)
 
